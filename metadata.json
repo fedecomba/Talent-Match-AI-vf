@@ -1,0 +1,5 @@
+{
+  "name": "Comparador de CV",
+  "description": "Una aplicación para gerentes de RRHH para analizar y comparar hasta tres candidatos para una oferta de trabajo específica. La aplicación toma como entrada la descripción del trabajo y los análisis individuales de los candidatos, y utiliza la API de Gemini para generar un informe ejecutivo final con rankings y recomendaciones.",
+  "requestFramePermissions": []
+}
